@@ -1,0 +1,19 @@
+{
+  "name": "assignment-1-product-crud-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An Express product CRUD API with in-memory storage.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
